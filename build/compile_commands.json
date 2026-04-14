@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/kali/game/build",
+  "command": "/usr/bin/c++  -I/home/kali/game/src -I/usr/include/SDL2 -I/usr/include/libpng16 -I/usr/include/webp -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/opus -I/usr/include/pipewire-0.3 -I/usr/include/spa-0.2 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -I/usr/include/libinstpatch-2 -I/usr/include/lua5.4 -std=gnu++17 -o CMakeFiles/EchoesOfTheLastSignal.dir/src/ai/EnemyAI.cpp.o -c /home/kali/game/src/ai/EnemyAI.cpp",
+  "file": "/home/kali/game/src/ai/EnemyAI.cpp",
+  "output": "CMakeFiles/EchoesOfTheLastSignal.dir/src/ai/EnemyAI.cpp.o"
+},
+{
+  "directory": "/home/kali/game/build",
+  "command": "/usr/bin/c++  -I/home/kali/game/src -I/usr/include/SDL2 -I/usr/include/libpng16 -I/usr/include/webp -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/opus -I/usr/include/pipewire-0.3 -I/usr/include/spa-0.2 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -I/usr/include/libinstpatch-2 -I/usr/include/lua5.4 -std=gnu++17 -o CMakeFiles/EchoesOfTheLastSignal.dir/src/core/Game.cpp.o -c /home/kali/game/src/core/Game.cpp",
+  "file": "/home/kali/game/src/core/Game.cpp",
+  "output": "CMakeFiles/EchoesOfTheLastSignal.dir/src/core/Game.cpp.o"
+},
+{
+  "directory": "/home/kali/game/build",
+  "command": "/usr/bin/c++  -I/home/kali/game/src -I/usr/include/SDL2 -I/usr/include/libpng16 -I/usr/include/webp -I/usr/include/harfbuzz -I/usr/include/freetype2 -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include -I/usr/include/opus -I/usr/include/pipewire-0.3 -I/usr/include/spa-0.2 -I/usr/include/dbus-1.0 -I/usr/lib/x86_64-linux-gnu/dbus-1.0/include -I/usr/include/libinstpatch-2 -I/usr/include/lua5.4 -std=gnu++17 -o CMakeFiles/EchoesOfTheLastSignal.dir/src/main.cpp.o -c /home/kali/game/src/main.cpp",
+  "file": "/home/kali/game/src/main.cpp",
+  "output": "CMakeFiles/EchoesOfTheLastSignal.dir/src/main.cpp.o"
+}
+]

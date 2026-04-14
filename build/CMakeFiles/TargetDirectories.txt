@@ -1,0 +1,3 @@
+/home/kali/game/build/CMakeFiles/EchoesOfTheLastSignal.dir
+/home/kali/game/build/CMakeFiles/edit_cache.dir
+/home/kali/game/build/CMakeFiles/rebuild_cache.dir
